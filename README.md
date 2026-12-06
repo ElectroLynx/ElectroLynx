@@ -2,7 +2,12 @@
 
 ## My official account Github
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=ElectroLynx&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />
+<a href="https://githubfolio.electrolynx.dev/ElectroLynx">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubfolio.electrolynx.dev/api/card/ElectroLynx.svg?theme=dark&v=3">
+    <img alt="GithubFolio de ElectroLynx" src="https://githubfolio.electrolynx.dev/api/card/ElectroLynx.svg?theme=light&v=3">
+  </picture>
+</a>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ElectroLynx&theme=tokyonight" alt="mystreak"/>
 
